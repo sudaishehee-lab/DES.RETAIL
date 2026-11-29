@@ -43,3 +43,8 @@ public/contact.html
 # GitHub Pages / Netlify / Vercel
 # _redirects
 # 404.html
+
+# Playwright test outputs
+playwright-report/
+test-results/
+test-output.txt

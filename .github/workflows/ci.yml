@@ -5,6 +5,7 @@ on:
     branches: [master]
   pull_request:
     branches: [master]
+  workflow_dispatch:
 
 jobs:
   ci:
@@ -40,8 +41,46 @@ jobs:
           fi
           echo "✓ dist/index.html verified"
 
-      - name: Upload build artifacts
+      - name: Install Playwright browsers
+        run: npx playwright install --with-deps
+
+      - name: Start dev server
+        run: vite dev --port 5173 --host &
+        working-directory: .
+
+      - name: Wait for dev server
+        run: |
+          i=0
+          while ! curl -s http://localhost:5173/ > /dev/null 2>&1; do
+            i=$((i+1))
+            if [ $i -gt 40 ]; then
+              echo "❌ Dev server failed to start"
+              exit 1
+            fi
+            sleep 1
+          done
+        working-directory: .
+
+      - name: Run Playwright E2E tests
+        run: npm run test:e2e
+
+      - name: Upload Playwright HTML report
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: des-retail-dist
-          path: dist/
+          name: playwright-report
+          path: playwright-report/
+
+      - name: Upload test screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-screenshots
+          path: tests/e2e/screenshots/
+
+      - name: Upload test traces
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-traces
+          path: playwright/.trace/
