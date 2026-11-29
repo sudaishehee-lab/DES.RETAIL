@@ -1,6 +1,10 @@
 import { Link } from 'react-router-dom'
+import { useEffect } from 'react'
 
 export default function NotFound() {
+  useEffect(() => {
+    document.title = 'DES.RETAIL — Page not found';
+  }, []);
   return (
     <div className="bg-ivory min-h-[70vh] flex items-center justify-center">
       <div className="text-center px-6">

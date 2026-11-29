@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useMemo, useState, useEffect } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { ChevronRight } from 'lucide-react'
 import { products } from '@/data/products'
@@ -13,6 +13,11 @@ function titleCase(slug: string) {
 }
 
 export default function Category() {
+  useEffect(() => {
+    if (slug) {
+      document.title = `${titleCase(slug)} — DES.RETAIL`;
+    }
+  }, []);
   const { slug } = useParams<{ slug: string }>()
   const [filters, setFilters] = useState({
     category: 'all',

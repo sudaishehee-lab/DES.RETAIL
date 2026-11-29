@@ -1,7 +1,11 @@
 import { Link } from 'react-router-dom'
+import { useEffect } from 'react'
 import { motion } from 'framer-motion'
 
 export default function BrandStory() {
+  useEffect(() => {
+    document.title = 'DES.RETAIL — Quiet luxury, considered.';
+  }, []);
   return (
     <div className="bg-ivory">
       {/* Hero */}

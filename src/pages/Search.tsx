@@ -6,6 +6,10 @@ import { ProductGrid } from '@/components/ProductGrid'
 import { FilterPanel } from '@/components/FilterPanel'
 
 export default function Search() {
+  useEffect(() => {
+    document.title = 'DES.RETAIL — Search Results';
+  }, []);
+
   const [searchParams, setSearchParams] = useSearchParams()
   const [query, setQuery] = useState(searchParams.get('q') || '')
   const [filters, setFilters] = useState({

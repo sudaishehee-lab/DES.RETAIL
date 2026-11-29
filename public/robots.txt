@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /#
+Sitemap: https://des-retail.com/sitemap.xml

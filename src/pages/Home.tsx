@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { ArrowRight } from 'lucide-react'
+import { useEffect } from 'react'
 import { products } from '@/data/products'
 import collections from '@/data/collections.json'
 import campaigns from '@/data/campaigns.json'
@@ -18,6 +19,10 @@ const newArrivals = [
 ].filter(Boolean)
 
 export default function Home() {
+  useEffect(() => {
+    document.title = 'DES.RETAIL — The architecture of restraint';
+  }, []);
+
   return (
     <div>
       {/* HERO */}

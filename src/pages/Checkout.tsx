@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { Check } from 'lucide-react'
 import { useCart } from '@/context/CartContext'
@@ -26,6 +26,9 @@ const EMPTY: FormData = {
 }
 
 export default function Checkout() {
+  useEffect(() => {
+    document.title = 'DES.RETAIL — Checkout — Demonstration';
+  }, []);
   const { items, subtotal, clearCart } = useCart()
   const navigate = useNavigate()
   const [form, setForm] = useState<FormData>(EMPTY)

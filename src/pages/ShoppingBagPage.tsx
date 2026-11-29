@@ -1,10 +1,14 @@
 import { Link, useNavigate } from 'react-router-dom'
+import { useEffect } from 'react'
 import { ChevronLeft, ChevronRight, X } from 'lucide-react'
 import { useCart } from '@/context/CartContext'
 import { Button } from '@/components/ui/Button'
 import { formatPrice } from '@/data/products'
 
 export default function ShoppingBagPage() {
+  useEffect(() => {
+    document.title = 'DES.RETAIL — Shopping Bag';
+  }, []);
   const { items, removeItem, setQuantity, clearCart, subtotal, itemCount } =
     useCart()
   const navigate = useNavigate()

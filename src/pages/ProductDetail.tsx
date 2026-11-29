@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { ChevronRight, Minus, Plus } from 'lucide-react'
 import {
@@ -18,6 +18,11 @@ const AVAILABILITY_LABEL: Record<string, string> = {
 }
 
 export default function ProductDetail() {
+  useEffect(() => {
+    if (product) {
+      document.title = `${product.name} — DES.RETAIL`;
+    }
+  }, []);
   const { id } = useParams<{ id: string }>()
   const product = id ? getProductById(id) : undefined
   const { addItem } = useCart()

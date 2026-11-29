@@ -1,6 +1,10 @@
 import { StoreListing } from '@/components/StoreListing'
+import { useEffect } from 'react'
 
 export default function Women() {
+  useEffect(() => {
+    document.title = 'DES.RETAIL — Women\'s Collection';
+  }, []);
   return (
     <StoreListing
       category="women"

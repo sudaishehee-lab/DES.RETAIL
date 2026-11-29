@@ -1,8 +1,12 @@
 import { Link } from 'react-router-dom'
+import { useEffect } from 'react'
 import { motion } from 'framer-motion'
 import campaigns from '@/data/campaigns.json'
 
 export default function Campaigns() {
+  useEffect(() => {
+    document.title = 'DES.RETAIL — Campaigns';
+  }, []);
   return (
     <div className="bg-ivory">
       <div className="max-w-[1600px] mx-auto px-6 lg:px-12 py-14 lg:py-20">
