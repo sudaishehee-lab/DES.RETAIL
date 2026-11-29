@@ -44,22 +44,22 @@ jobs:
       - name: Install Playwright browsers
         run: npx playwright install --with-deps
 
-      - name: Start dev server
-        run: vite dev --port 5173 --host &
-        working-directory: .
+      - name: Run lint
+        run: npm run lint
 
-      - name: Wait for dev server
+      - name: Run TypeScript check
+        run: npx tsc -b
+
+      - name: Run build
+        run: npm run build
+
+      - name: Verify dist output
         run: |
-          i=0
-          while ! curl -s http://localhost:5173/ > /dev/null 2>&1; do
-            i=$((i+1))
-            if [ $i -gt 40 ]; then
-              echo "❌ Dev server failed to start"
-              exit 1
-            fi
-            sleep 1
-          done
-        working-directory: .
+          if [ ! -f dist/index.html ]; then
+            echo "❌ dist/index.html not found"
+            exit 1
+          fi
+          echo "✓ dist/index.html verified"
 
       - name: Run Playwright E2E tests
         run: npm run test:e2e

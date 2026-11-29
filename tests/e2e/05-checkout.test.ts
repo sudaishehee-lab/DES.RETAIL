@@ -2,6 +2,11 @@ import { test, expect } from '@playwright/test';
 
 test.describe('Checkout', () => {
   test('Required field validation shows errors', async ({ page }) => {
+    // Add a product to cart first so the form is displayed
+    await page.goto('/product/W-001');
+    await page.click('button:has-text("Black")');
+    await page.click('button:has-text("M")');
+    await page.click('button:has-text("Add to bag")');
     await page.goto('/checkout');
     await page.click('button:has-text("Place demonstration order")');
     // Should show validation errors
@@ -10,6 +15,11 @@ test.describe('Checkout', () => {
   });
 
   test('Invalid email validation', async ({ page }) => {
+    // Add a product to cart first so the form is displayed
+    await page.goto('/product/W-001');
+    await page.click('button:has-text("Black")');
+    await page.click('button:has-text("M")');
+    await page.click('button:has-text("Add to bag")');
     await page.goto('/checkout');
     // Fill form with invalid email
     await page.fill('input[name="email"]', 'not-an-email');
@@ -20,7 +30,7 @@ test.describe('Checkout', () => {
     await page.fill('input[name="postcode"]', '12345');
     await page.click('button:has-text("Place demonstration order")');
     // Should show email error
-    const emailError = page.locator('text:Enter a valid email address');
+    const emailError = page.getByText('Enter a valid email address');
     await expect(emailError).toBeVisible();
   });
 
@@ -30,10 +40,10 @@ test.describe('Checkout', () => {
     await page.click('button:has-text("Black")');
     await page.click('button:has-text("M")');
     await page.click('button:has-text("Add to bag")');
-    
+
     // Go to checkout
     await page.goto('/checkout');
-    
+
     // Fill valid form (demo only)
     await page.fill('input[name="email"]', 'test@test.com');
     await page.fill('input[name="firstName"]', 'Test');
@@ -41,14 +51,14 @@ test.describe('Checkout', () => {
     await page.fill('input[name="address"]', '123 Test St');
     await page.fill('input[name="city"]', 'Testville');
     await page.fill('input[name="postcode"]', '12345');
-    
+
     await page.click('button:has-text("Place demonstration order")');
-    
+
     // Should show demo confirmation
-    await expect(page.locator('text:This is a demonstration')).toBeVisible();
-    
+    await expect(page.getByText('This is a demonstration')).toBeVisible();
+
     // Cart should be cleared
     await page.goto('/bag');
-    await expect(page.locator('text:Your bag is empty')).toBeVisible();
+    await expect(page.getByText('Your bag is empty')).toBeVisible();
   });
 });

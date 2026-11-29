@@ -19,8 +19,8 @@ test.describe('Responsiveness', () => {
     test(`${vp.name} - navigation visible`, async ({ page }) => {
       await page.setViewportSize({ width: vp.width, height: vp.height });
       await page.goto('/');
-      // Header/nav should be visible
-      await expect(page.locator('nav, header')).toBeVisible();
+      // Header/nav should be visible - use getByRole for banner region
+      await expect(page.getByRole('banner')).toBeVisible();
     });
   }
 });

@@ -16,6 +16,14 @@ const config = {
     bypassCSP: true,
     trace: 'on-first-retain',
   },
+  // Start dev server automatically before tests
+  webServer: {
+    command: 'vite dev --port 5173 --host',
+    url: 'http://localhost:5173',
+    reuseExistingServer: !process.env.CI,
+    timeout: 120000,
+    testMatch: ['**/*.{test,spec.}.{js,ts,jsx,tsx}'],
+  },
   retries: 0,
   workers: process.env.CI ? 1 : undefined,
   reporter: [
