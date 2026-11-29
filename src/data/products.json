@@ -1,0 +1,454 @@
+[
+  {
+    "id": "W-001",
+    "name": "Oversized Tailored Blazer",
+    "category": "women",
+    "subcategory": "Tailoring",
+    "collection": "Autumn Editorial",
+    "price": 485,
+    "description": "A relaxed, architectural blazer in mid-weight wool blend. Notched lapels, single-breasted closure, and welt pockets. Cut for an elongated, unstructured silhouette.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colours": [
+      "Black",
+      "Stone",
+      "Charcoal"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=1200&q=85",
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1200&q=85"
+    ],
+    "availability": "in-stock"
+  },
+  {
+    "id": "W-002",
+    "name": "Silk Slip Midi Dress",
+    "category": "women",
+    "subcategory": "Dresses",
+    "collection": "Evening Edit",
+    "price": 320,
+    "description": "Bias-cut silk slip dress in a liquid charcoal tone. Thin adjustable straps, square neckline, hand-finished hems. Minimalist evening wear.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colours": [
+      "Black",
+      "Ivory",
+      "Charcoal"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=1200&q=85",
+      "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200&q=85"
+    ],
+    "availability": "in-stock"
+  },
+  {
+    "id": "W-003",
+    "name": "Double-Faced Wool Coat",
+    "category": "women",
+    "subcategory": "Outerwear",
+    "collection": "Autumn Editorial",
+    "price": 890,
+    "description": "Double-faced wool coat with a dropped shoulder and concealed fastening. Mid-calf length, tonal lining, patch pockets. Architectural winter layering.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colours": [
+      "Black",
+      "Stone"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1200&q=85",
+      "https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?w=1200&q=85",
+      "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=1200&q=85"
+    ],
+    "availability": "in-stock"
+  },
+  {
+    "id": "W-004",
+    "name": "Ribbed Knit Polo",
+    "category": "women",
+    "subcategory": "Knitwear",
+    "collection": "Essentials",
+    "price": 165,
+    "description": "Fine-gauge merino ribbed knit polo. Two-button placket, ribbed trim, regular fit. A considered everyday layer.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Black",
+      "Ivory",
+      "Muted Grey",
+      "Stone"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=1200&q=85",
+      "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=1200&q=85"
+    ],
+    "availability": "in-stock"
+  },
+  {
+    "id": "W-005",
+    "name": "Wide-Leg Trousers",
+    "category": "women",
+    "subcategory": "Trousers",
+    "collection": "Tailoring",
+    "price": 265,
+    "description": "High-waisted wide-leg trousers in structured cotton twill. Pleated front, concealed zip fastening, unfinished hem for tailoring.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colours": [
+      "Black",
+      "Charcoal",
+      "Stone"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=1200&q=85",
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=1200&q=85"
+    ],
+    "availability": "in-stock"
+  },
+  {
+    "id": "W-006",
+    "name": "Poplin Shirt",
+    "category": "women",
+    "subcategory": "Shirts",
+    "collection": "Essentials",
+    "price": 185,
+    "description": "Crisp organic cotton poplin shirt. Classic collar, French cuffs, slightly elongated back hem. Tucked or worn loose.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colours": [
+      "White",
+      "Ivory",
+      "Black"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200&q=85",
+      "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=1200&q=85"
+    ],
+    "availability": "in-stock"
+  },
+  {
+    "id": "W-007",
+    "name": "Straight-Leg Denim",
+    "category": "women",
+    "subcategory": "Denim",
+    "collection": "Essentials",
+    "price": 210,
+    "description": "Rigid organic cotton denim in a vintage wash. High-rise straight-leg, five-pocket construction, branded hardware.",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "colours": [
+      "Indigo",
+      "Black",
+      "Stone"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=1200&q=85",
+      "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=1200&q=85"
+    ],
+    "availability": "low-stock"
+  },
+  {
+    "id": "W-008",
+    "name": "A-Line Midi Skirt",
+    "category": "women",
+    "subcategory": "Skirts",
+    "collection": "Evening Edit",
+    "price": 195,
+    "description": "A-line midi skirt in crepe. High waist, concealed back zip, knee-length hem. Fluid drape, minimal finish.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colours": [
+      "Black",
+      "Ivory",
+      "Charcoal"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?w=1200&q=85",
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=1200&q=85"
+    ],
+    "availability": "in-stock"
+  },
+  {
+    "id": "W-009",
+    "name": "Leather Tote Bag",
+    "category": "women",
+    "subcategory": "Bags",
+    "collection": "Leather Goods",
+    "price": 620,
+    "description": "Vegetable-tanned leather tote with tonal stitching. Top handles, detachable shoulder strap, internal slip pocket. Ages beautifully.",
+    "sizes": [
+      "One Size"
+    ],
+    "colours": [
+      "Black",
+      "Stone",
+      "Charcoal"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?w=1200&q=85",
+      "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200&q=85"
+    ],
+    "availability": "in-stock"
+  },
+  {
+    "id": "W-010",
+    "name": "Minimal Leather Sandals",
+    "category": "women",
+    "subcategory": "Shoes",
+    "collection": "Leather Goods",
+    "price": 295,
+    "description": "Square-toe leather sandals with two thin straps and a low block heel. Hand-stitched sole, minimal hardware.",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "colours": [
+      "Black",
+      "Stone",
+      "Ivory"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?w=1200&q=85"
+    ],
+    "availability": "in-stock"
+  },
+  {
+    "id": "W-011",
+    "name": "Cashmere Turtleneck",
+    "category": "women",
+    "subcategory": "Knitwear",
+    "collection": "Essentials",
+    "price": 340,
+    "description": "100% cashmere turtleneck in a fine-gauge knit. Relaxed body, ribbed cuffs and hem. Timeless layering piece.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Black",
+      "Ivory",
+      "Muted Grey",
+      "Charcoal"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=1200&q=85",
+      "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=1200&q=85"
+    ],
+    "availability": "in-stock"
+  },
+  {
+    "id": "W-012",
+    "name": "Asymmetric Silk Top",
+    "category": "women",
+    "subcategory": "Clothing",
+    "collection": "Evening Edit",
+    "price": 220,
+    "description": "Asymmetric neckline silk top in ivory. Single shoulder drape, relaxed fit, tonal buttons down the side seam.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colours": [
+      "Ivory",
+      "Black"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=1200&q=85",
+      "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200&q=85"
+    ],
+    "availability": "in-stock"
+  },
+  {
+    "id": "M-001",
+    "name": "Double-Breasted Wool Coat",
+    "category": "men",
+    "subcategory": "Outerwear",
+    "collection": "Autumn Editorial",
+    "price": 760,
+    "description": "Double-breasted wool coat in charcoal. Wide lapels, mid-thigh length, internal canvas construction. Structured yet wearable.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Charcoal",
+      "Black",
+      "Stone"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?w=1200&q=85",
+      "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=1200&q=85"
+    ],
+    "availability": "in-stock"
+  },
+  {
+    "id": "M-002",
+    "name": "Tailored Trousers",
+    "category": "men",
+    "subcategory": "Tailoring",
+    "collection": "Tailoring",
+    "price": 245,
+    "description": "Tailored wool-blend trousers. Pleated front, slash pockets, unfinished hem. Cut for a clean, straight silhouette.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Black",
+      "Charcoal",
+      "Stone"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=1200&q=85",
+      "https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?w=1200&q=85"
+    ],
+    "availability": "in-stock"
+  },
+  {
+    "id": "M-003",
+    "name": "Oxford Shirt",
+    "category": "men",
+    "subcategory": "Shirts",
+    "collection": "Essentials",
+    "price": 155,
+    "description": "Button-down oxford shirt in white cotton. Barrel cuffs, chest pocket, regular fit. A considered wardrobe staple.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "White",
+      "Ivory",
+      "Muted Grey"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=1200&q=85",
+      "https://images.unsplash.com/photo-1551232864-3f0890e580d9?w=1200&q=85"
+    ],
+    "availability": "in-stock"
+  },
+  {
+    "id": "M-004",
+    "name": "Leather Derby Shoes",
+    "category": "men",
+    "subcategory": "Shoes",
+    "collection": "Leather Goods",
+    "price": 410,
+    "description": "Full-grain leather derby shoes. Blake-stitched sole, tonal laces, minimal profile. Hand-finished edges.",
+    "sizes": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "colours": [
+      "Black",
+      "Charcoal",
+      "Stone"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?w=1200&q=85",
+      "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=1200&q=85"
+    ],
+    "availability": "in-stock"
+  },
+  {
+    "id": "M-005",
+    "name": "Merino Crewneck",
+    "category": "men",
+    "subcategory": "Knitwear",
+    "collection": "Essentials",
+    "price": 185,
+    "description": "Fine-gauge merino wool crewneck. Ribbed neck, cuffs, and hem. Regular fit, minimal branding.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Black",
+      "Ivory",
+      "Muted Grey",
+      "Stone"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=1200&q=85",
+      "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=1200&q=85"
+    ],
+    "availability": "in-stock"
+  },
+  {
+    "id": "M-006",
+    "name": "Canvas Tote",
+    "category": "men",
+    "subcategory": "Bags",
+    "collection": "Leather Goods",
+    "price": 195,
+    "description": "Heavyweight canvas tote with leather trims and top handles. Minimal branding, interior zip pocket.",
+    "sizes": [
+      "One Size"
+    ],
+    "colours": [
+      "Black",
+      "Stone",
+      "Charcoal"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?w=1200&q=85",
+      "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200&q=85"
+    ],
+    "availability": "in-stock"
+  }
+]

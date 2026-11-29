@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "autumn-editorial",
+    "title": "Autumn Editorial",
+    "description": "Architectural tailoring and considered layering for the season.",
+    "image": "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=1200&q=85"
+  },
+  {
+    "slug": "evening-edit",
+    "title": "Evening Edit",
+    "description": "Minimalist evening wear in liquid silk and crepe.",
+    "image": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=1200&q=85"
+  },
+  {
+    "slug": "essentials",
+    "title": "Essentials",
+    "description": "Timeless wardrobe foundations in neutral tones.",
+    "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200&q=85"
+  },
+  {
+    "slug": "leather-goods",
+    "title": "Leather Goods",
+    "description": "Vegetable-tanned leather bags and minimal footwear.",
+    "image": "https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?w=1200&q=85"
+  }
+]

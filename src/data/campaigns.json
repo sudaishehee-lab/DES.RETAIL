@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "atelier-01",
+    "title": "Atelier 01",
+    "subtitle": "The new season",
+    "description": "A study in structure and restraint. Tailoring rendered in mid-weight wool, neutral tones, and architectural proportion.",
+    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1400&q=85",
+    "link": "/women",
+    "linkLabel": "Shop the collection"
+  },
+  {
+    "slug": "atelier-02",
+    "title": "Atelier 02",
+    "subtitle": "Evening restraint",
+    "description": "Silk slip dresses and crepe silhouettes for considered evening wear.",
+    "image": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=1400&q=85",
+    "link": "/women",
+    "linkLabel": "Explore"
+  },
+  {
+    "slug": "atelier-03",
+    "title": "Atelier 03",
+    "subtitle": "The leather edit",
+    "description": "Vegetable-tanned leather bags and minimal footwear. Objects that age with intention.",
+    "image": "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=1400&q=85",
+    "link": "/men",
+    "linkLabel": "Discover"
+  }
+]
